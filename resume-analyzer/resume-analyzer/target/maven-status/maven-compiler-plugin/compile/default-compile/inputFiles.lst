@@ -1,0 +1,11 @@
+D:\MSC 2nd year Project\AI Resume & AI Chat\resume-analyzer\resume-analyzer\src\main\java\com\techietact\Controller\GeminiAIController.java
+D:\MSC 2nd year Project\AI Resume & AI Chat\resume-analyzer\resume-analyzer\src\main\java\com\techietact\Controller\ResumeController.java
+D:\MSC 2nd year Project\AI Resume & AI Chat\resume-analyzer\resume-analyzer\src\main\java\com\techietact\DTO\ResumeAnalysisResponse.java
+D:\MSC 2nd year Project\AI Resume & AI Chat\resume-analyzer\resume-analyzer\src\main\java\com\techietact\entity\ResumeEntity.java
+D:\MSC 2nd year Project\AI Resume & AI Chat\resume-analyzer\resume-analyzer\src\main\java\com\techietact\repository\ResumeRepository.java
+D:\MSC 2nd year Project\AI Resume & AI Chat\resume-analyzer\resume-analyzer\src\main\java\com\techietact\ResumeAnalyzerApplication.java
+D:\MSC 2nd year Project\AI Resume & AI Chat\resume-analyzer\resume-analyzer\src\main\java\com\techietact\service\GeminiAIService.java
+D:\MSC 2nd year Project\AI Resume & AI Chat\resume-analyzer\resume-analyzer\src\main\java\com\techietact\service\GeminiAIServiceImpl.java
+D:\MSC 2nd year Project\AI Resume & AI Chat\resume-analyzer\resume-analyzer\src\main\java\com\techietact\service\ResumeService.java
+D:\MSC 2nd year Project\AI Resume & AI Chat\resume-analyzer\resume-analyzer\src\main\java\com\techietact\service\ResumeServiceImpl.java
+D:\MSC 2nd year Project\AI Resume & AI Chat\resume-analyzer\resume-analyzer\src\main\java\com\techietact\util\ResumeAnalyzerUtil.java

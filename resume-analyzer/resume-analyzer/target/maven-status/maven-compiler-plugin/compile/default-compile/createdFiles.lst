@@ -1,0 +1,11 @@
+com\techietact\entity\ResumeEntity.class
+com\techietact\Controller\GeminiAIController.class
+com\techietact\service\GeminiAIService.class
+com\techietact\ResumeAnalyzerApplication.class
+com\techietact\repository\ResumeRepository.class
+com\techietact\service\ResumeServiceImpl.class
+com\techietact\DTO\ResumeAnalysisResponse.class
+com\techietact\service\ResumeService.class
+com\techietact\Controller\ResumeController.class
+com\techietact\service\GeminiAIServiceImpl.class
+com\techietact\util\ResumeAnalyzerUtil.class

@@ -1,0 +1,29 @@
+<div class="chat-box">
+
+    <h4>🤖 AI Chat</h4>
+
+    <div class="chat-window">
+        <div *ngFor="let m of chat">
+
+            <div class="msg user" *ngIf="m.from=='user'">
+                👤 {{ m.text }}
+            </div>
+
+            <div class="msg ai" *ngIf="m.from=='ai'">
+                🤖 {{ m.text }}
+            </div>
+
+        </div>
+
+        <div *ngIf="loading" class="msg ai">
+            ⏳ Thinking...
+        </div>
+    </div>
+
+    <textarea rows="3" [(ngModel)]="userMessage" placeholder="Ask something..."></textarea>
+
+    <button class="btn btn-primary w-100 mt-2" (click)="sendMessage()">
+    Send
+  </button>
+
+</div>

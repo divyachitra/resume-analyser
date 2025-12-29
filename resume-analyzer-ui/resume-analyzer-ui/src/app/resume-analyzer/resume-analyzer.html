@@ -1,0 +1,66 @@
+<div class="chat-wrapper">
+    <div class="chat-card">
+
+        <div class="chat-header">
+            🤖 AI Resume Analyzer
+            <span class="theme-toggle" (click)="toggleTheme()">🌙 / ☀️</span>
+        </div>
+
+        <div class="chat-body" id="chatWindow">
+            <div class="bubble ai">
+                Hello 👋 <br> Paste the job description and upload resumes to begin AI analysis.
+            </div>
+
+            <div *ngIf="aiMessage" class="bubble ai">
+                {{ aiMessage }}
+            </div>
+
+            <div *ngIf="results.length > 0" class="bubble ai">
+                <h6 class="mb-2">📊 Resume Shortlisting Result</h6>
+
+                <table class="table table-dark table-sm mb-0">
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>File</th>
+                            <th>Resume</th>
+                            <th>ATS</th>
+                            <th>JD Match</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr *ngFor="let r of results">
+                            <td>{{ r.rank }}</td>
+                            <td>{{ r.fileName }}</td>
+                            <td>{{ r.resumeScore | number:'1.0-1' }}</td>
+                            <td>{{ r.atsScore }}</td>
+                            <td>{{ r.jdMatchScore | number:'1.0-0' }}%</td>
+                            <td>
+                                <span *ngIf="r.shortlisted" class="text-success fw-bold">✔ Shortlisted</span>
+                                <span *ngIf="!r.shortlisted" class="text-danger fw-bold">✖ Rejected</span>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+        </div>
+
+        <div class="chat-footer">
+            <textarea class="form-control chat-input" rows="3" placeholder="Paste job description here..." [(ngModel)]="jobDescription"></textarea>
+
+            <input type="file" class="form-control mt-2" multiple accept=".pdf,.doc,.docx" (change)="onFileChange($event)">
+
+            <small *ngIf="selectedFiles.length > 0" class="text-info">
+        📄 {{ selectedFiles.length }} resume(s) selected
+      </small>
+
+            <button class="btn btn-ai mt-3" (click)="analyze()" [disabled]="loading">
+        {{ loading ? 'Analyzing...' : 'Analyze & Shortlist' }}
+      </button>
+        </div>
+
+    </div>
+</div>

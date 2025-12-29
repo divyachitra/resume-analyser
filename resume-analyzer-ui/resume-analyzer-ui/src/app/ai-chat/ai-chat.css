@@ -1,0 +1,54 @@
+.chat-box {
+    width: 100%;
+    height: 520px;
+    background: rgba(255, 255, 255, .12);
+    backdrop-filter: blur(16px);
+    border-radius: 18px;
+    padding: 15px;
+    box-shadow: 0 0 45px rgba(0, 229, 255, .45);
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* CHAT VIEW */
+
+.chat-window {
+    flex: 1;
+    overflow-y: auto;
+    background: rgba(0, 229, 255, 0.12);
+    border-radius: 12px;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid rgba(255, 255, 255, .1);
+}
+
+
+/* MESSAGE BUBBLES */
+
+.msg {
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+.user {
+    background: #0077ff;
+    text-align: right;
+}
+
+.ai {
+    background: #00e5ff38;
+}
+
+
+/* INPUT */
+
+textarea {
+    width: 100%;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, .15);
+    color: white;
+    border: none;
+}
